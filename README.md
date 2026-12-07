@@ -1,12 +1,20 @@
-# Restaurant Tips - Data Visualization (Project 2)
+# Tips Data Visualization
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ranisconsoligodwin-prog/tips-visualization-project-02/blob/main/Tips_Visualization_Project_02.ipynb)
+A small Python project where I explored the Seaborn tips dataset and practised making charts.
 
-Data visualization project on the Seaborn `tips` dataset using Matplotlib and Seaborn.
+The notebook includes:
+- Basic data exploration
+- Bar and histogram charts
+- Box and scatter plots
+- A correlation heatmap
 
-## Links
-- **Google Colab:** https://colab.research.google.com/github/ranisconsoligodwin-prog/tips-visualization-project-02/blob/main/Tips_Visualization_Project_02.ipynb
+## Tools
+Python, Pandas, Matplotlib and Seaborn.
 
 ## Files
-- `Tips_Visualization_Project_02.ipynb` — Notebook with histogram, bar chart, box plot, scatter plot, correlation heatmap, and 2x2 dashboard export (`tips_overview.png`).
-- `requirements.txt` — Python libraries used.
+- `Tips_Visualization_Project_02.ipynb` – Jupyter Notebook
+- `requirements.txt` – Required libraries
+
+Install the libraries using `pip install -r requirements.txt`, then open the notebook in Jupyter.
+
+This project helped me practise data visualization.
